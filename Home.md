@@ -1,3 +1,3 @@
 ```
-sudo apt-get install ros-kinetic-amcl
+sudo apt-get install ros-kinetic-navigation
 ```
