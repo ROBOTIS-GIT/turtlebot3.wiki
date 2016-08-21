@@ -34,3 +34,56 @@ sudo apt-get install ros-kinetic-rplidar-ros
 sudo chmod a+rw /dev/ttyUSB0
 roslaunch rplidar_ros rplidar.launch
 ```
+
+# Run the Turtlebot3 nodes
+
+## Turtlebot3 on PC
+```
+roscore
+roslaunch turtlebot3_node turtlebot3_node.launch --screen
+roslaunch turtlebot3_slam turtlebot3_slam.launch
+rosrun rviz rviz -d `rospack find turtlebot3_slam`/rviz/turtlebot3_slam.rviz
+rqt_image_view
+roslaunch teleop_twist_joy teleop.launch
+rosrun map_server map_saver
+roslaunch turtlebot_teleop ps3_teleop.launch --screen
+
+roslaunch turtlebot3_navigation turtlebot3_navigation.launch
+rosrun rviz rviz -d `rospack find turtlebot3_navigation`/rviz/turtlebot3_nav.rviz
+```
+
+## Turtlebot3 on SBC
+```
+ssh oroca@192.168.1.9
+sudo chmod a+rw /dev/ttyUSB0
+rosrun dynamixel_controller dynamixel_controller_node
+sudo chmod a+rw /dev/ttyUSB1
+roslaunch rplidar_ros rplidar.launch
+rosrun raspicam raspicam_node
+```
+
+## etc.
+```
+sudo vim /etc/network/interfaces
+iface lo inet loopback
+
+auto wlan0
+iface wlan0 inet static
+wpa-ssid ?
+wpa-psk ?
+```
+
+## Turtlebot3 4WD on SBC
+```
+ssh oroca@192.168.1.12
+sudo chmod a+rw /dev/ttyUSB0
+rosrun dynamixel_controller_4wd_omni dynamixel_controller_4wd_omni_node
+roslaunch turtlebot3_node turtlebot3_node.launch --screen
+```
+
+## Turtlebot3 4WD on PC
+```
+roscore
+roslaunch turtlebot3_node turtlebot3_node.launch --screen
+roslaunch teleop_multi_twist_joy teleop.launch
+```
