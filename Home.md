@@ -2,6 +2,7 @@
 ```
 sudo apt-get install ros-kinetic-navigation
 sudo apt-get install ros-kinetic-joy
+sudo apt-get install ros-kinetic-openni2-camera
 ```
 
 # Install packages related **sensors**
