@@ -56,7 +56,7 @@ rosrun rviz rviz -d `rospack find turtlebot3_navigation`/rviz/turtlebot3_nav.rvi
 ```
 ssh oroca@192.168.1.9
 sudo chmod a+rw /dev/ttyUSB0
-rosrun dynamixel_controller dynamixel_controller_node
+rosrun turtlebot3_diff_driver turtlebot3_diff_driver_node
 sudo chmod a+rw /dev/ttyUSB1
 roslaunch rplidar_ros rplidar.launch
 rosrun raspicam raspicam_node
