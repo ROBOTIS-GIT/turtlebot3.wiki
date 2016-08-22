@@ -1,6 +1,7 @@
 # Install packages related **navigation**
 ```
 sudo apt-get install ros-kinetic-navigation
+sudo apt-get install ros-kinetic-joy
 ```
 
 # Install packages related **sensors**
