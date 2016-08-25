@@ -43,17 +43,21 @@ roslaunch rplidar_ros rplidar.launch
 
 # Run the Turtlebot3 nodes
 
-## Turtlebot3 on PC
+## Turtlebot3 on PC (SLAM)
 ```
 roscore
 roslaunch turtlebot3_node turtlebot3_node.launch --screen
 roslaunch turtlebot3_slam turtlebot3_slam.launch
 rosrun rviz rviz -d `rospack find turtlebot3_slam`/rviz/turtlebot3_slam.rviz
-rqt_image_view
 roslaunch teleop_twist_joy teleop.launch
-rosrun map_server map_saver
-roslaunch turtlebot_teleop ps3_teleop.launch --screen
 
+rosrun map_server map_saver
+```
+
+## Turtlebot3 on PC (Navigation)
+```
+roscore
+roslaunch turtlebot3_node turtlebot3_node.launch --screen
 roslaunch turtlebot3_navigation turtlebot3_navigation.launch
 rosrun rviz rviz -d `rospack find turtlebot3_navigation`/rviz/turtlebot3_nav.rviz
 ```
