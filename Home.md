@@ -72,7 +72,7 @@ rosrun raspicam raspicam_node
 sudo chmod a+rw /dev/ttyUSB0
 rosrun turtlebot3_diff_driver turtlebot3_diff_driver_node
 roslaunch astra_launch astra.launch
-rosrun depthimage_to_laserscan depthimage_to_laserscan image:=/camera/deth/image_raw_output_frame_id:=/base_scan
+rosrun depthimage_to_laserscan depthimage_to_laserscan image:=/camera/depth/image_raw _output_frame_id:=/base_scan
 ```
 
 ## Turtlebot3 with xtion on SBC
@@ -80,7 +80,7 @@ rosrun depthimage_to_laserscan depthimage_to_laserscan image:=/camera/deth/image
 sudo chmod a+rw /dev/ttyUSB0
 rosrun turtlebot3_diff_driver turtlebot3_diff_driver_node
 roslaunch openni2_launch openni2.launch
-rosrun depthimage_to_laserscan depthimage_to_laserscan image:=/camera/deth/image_raw_output_frame_id:=/base_scan
+rosrun depthimage_to_laserscan depthimage_to_laserscan image:=/camera/deth/image_raw _output_frame_id:=/base_scan
 ```
 
 ## etc.
