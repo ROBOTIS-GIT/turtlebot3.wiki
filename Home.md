@@ -64,7 +64,7 @@ rosrun rviz rviz -d `rospack find turtlebot3_navigation`/rviz/turtlebot3_nav.rvi
 
 ## Turtlebot3 with rplidar on SBC
 ```
-ssh steam@192.168.x.x
+ssh oroca@192.168.x.x
 sudo chmod a+rw /dev/ttyUSB0
 rosrun turtlebot3_diff_driver turtlebot3_diff_driver_node
 sudo chmod a+rw /dev/ttyUSB1
@@ -74,7 +74,7 @@ rosrun raspicam raspicam_node
 
 ## Turtlebot3 with astra on SBC
 ```
-ssh steam@192.168.x.x
+ssh oroca@192.168.x.x
 sudo chmod a+rw /dev/ttyUSB0
 rosrun turtlebot3_diff_driver turtlebot3_diff_driver_node
 roslaunch astra_launch astra.launch
@@ -83,7 +83,7 @@ rosrun depthimage_to_laserscan depthimage_to_laserscan image:=/camera/depth/imag
 
 ## Turtlebot3 with xtion on SBC
 ```
-ssh steam@192.168.x.x
+ssh oroca@192.168.x.x
 sudo chmod a+rw /dev/ttyUSB0
 rosrun turtlebot3_diff_driver turtlebot3_diff_driver_node
 roslaunch openni2_launch openni2.launch
@@ -124,7 +124,7 @@ roslaunch teleop_multi_twist_joy teleop.launch
 
 ## Turtlebot3 4WD on SBC
 ```
-ssh steam@192.168.x.x
+ssh oroca@192.168.x.x
 sudo chmod a+rw /dev/ttyUSB0
 rosrun dynamixel_controller_4wd_omni dynamixel_controller_4wd_omni_node
 roslaunch turtlebot3_node turtlebot3_node.launch --screen
