@@ -2,6 +2,7 @@
 ```
 sudo apt-get install ros-kinetic-navigation
 sudo apt-get install ros-kinetic-joy
+sudo apt-get install ros-kinetic-diagnostic*
 sudo apt-get install ros-kinetic-openni2-camera ros-kinetic-openni2-launch 
 sudo apt-get install ros-kinetic-astra-camera ros-kinetic-astra-launch
 sudo apt-get install ros-kinetic-depthimage-to-laserscan
