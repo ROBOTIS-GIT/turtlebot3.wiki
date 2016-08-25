@@ -66,7 +66,15 @@ roslaunch rplidar_ros rplidar.launch
 rosrun raspicam raspicam_node
 ```
 
-## Turtlebot3 with depth sensors on SBC
+## Turtlebot3 with astra on SBC
+```
+sudo chmod a+rw /dev/ttyUSB0
+rosrun turtlebot3_diff_driver turtlebot3_diff_driver_node
+roslaunch astra_launch astra.launch
+rosrun depthimage_to_laserscan depthimage_to_laserscan image:=/camera/deth/image_raw_output_frame_id:=/base_scan
+```
+
+## Turtlebot3 with xtion on SBC
 ```
 sudo chmod a+rw /dev/ttyUSB0
 rosrun turtlebot3_diff_driver turtlebot3_diff_driver_node
