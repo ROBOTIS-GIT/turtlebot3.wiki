@@ -55,7 +55,7 @@ roslaunch turtlebot3_navigation turtlebot3_navigation.launch
 rosrun rviz rviz -d `rospack find turtlebot3_navigation`/rviz/turtlebot3_nav.rviz
 ```
 
-## Turtlebot3 on SBC
+## Turtlebot3 with rplidar on SBC
 ```
 ssh oroca@192.168.1.9
 sudo chmod a+rw /dev/ttyUSB0
@@ -63,6 +63,14 @@ rosrun turtlebot3_diff_driver turtlebot3_diff_driver_node
 sudo chmod a+rw /dev/ttyUSB1
 roslaunch rplidar_ros rplidar.launch
 rosrun raspicam raspicam_node
+```
+
+## Turtlebot3 with depth sensors on SBC
+```
+sudo chmod a+rw /dev/ttyUSB0
+rosrun turtlebot3_diff_driver turtlebot3_diff_driver_node
+roslaunch openni2_launch openni2.launch
+rosrun depthimage_to_laserscan depthimage_to_laserscan image:=/camera/deth/image_raw_output_frame_id:=/base_scan
 ```
 
 ## etc.
