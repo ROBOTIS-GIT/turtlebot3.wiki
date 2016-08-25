@@ -94,7 +94,7 @@ Default Gateway 192.168.0.1
 sudo chmod a+rw /dev/ttyUSB0
 rosrun turtlebot3_diff_driver turtlebot3_diff_driver_node
 sudo chmod a+rw /dev/ttyACM0
-rosrun urg_node urg_node _ip_address:=192.168.0.10 _output_frame_id:=/base_scan
+rosrun urg_node urg_node _ip_address:=192.168.0.10 _frame_id:=/base_scan
 ```
 
 ## etc.
