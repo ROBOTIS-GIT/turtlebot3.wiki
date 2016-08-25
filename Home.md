@@ -115,17 +115,17 @@ wpa-ssid ?
 wpa-psk ?
 ```
 
-## Turtlebot3 4WD on SBC
-```
-ssh oroca@192.168.1.12
-sudo chmod a+rw /dev/ttyUSB0
-rosrun dynamixel_controller_4wd_omni dynamixel_controller_4wd_omni_node
-roslaunch turtlebot3_node turtlebot3_node.launch --screen
-```
-
 ## Turtlebot3 4WD on PC
 ```
 roscore
 roslaunch turtlebot3_node turtlebot3_node.launch --screen
 roslaunch teleop_multi_twist_joy teleop.launch
+```
+
+## Turtlebot3 4WD on SBC
+```
+ssh steam@192.168.x.x
+sudo chmod a+rw /dev/ttyUSB0
+rosrun dynamixel_controller_4wd_omni dynamixel_controller_4wd_omni_node
+roslaunch turtlebot3_node turtlebot3_node.launch --screen
 ```
