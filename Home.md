@@ -1,5 +1,6 @@
 # Install packages related **navigation**
 ```
+sudo apt-get install ros-kinetic-gmapping
 sudo apt-get install ros-kinetic-navigation
 sudo apt-get install ros-kinetic-joy
 sudo apt-get install ros-kinetic-diagnostic*
