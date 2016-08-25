@@ -85,6 +85,12 @@ rosrun depthimage_to_laserscan depthimage_to_laserscan image:=/camera/depth/imag
 
 ## Turtlebot3 with UTM-30LX-EW on SBC
 ```
+IP Address 192.168.0.15
+Subnet Mask 255.255.255.0
+Default Gateway 192.168.0.1
+```
+
+```
 sudo chmod a+rw /dev/ttyUSB0
 rosrun turtlebot3_diff_driver turtlebot3_diff_driver_node
 sudo chmod a+rw /dev/ttyACM0
