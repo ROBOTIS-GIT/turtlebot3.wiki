@@ -1,4 +1,4 @@
-# Install packages related **navigation**
+# Install packages related **SLAM and Navigation**
 ```
 sudo apt-get install ros-kinetic-gmapping
 sudo apt-get install ros-kinetic-navigation
@@ -7,6 +7,7 @@ sudo apt-get install ros-kinetic-diagnostic*
 sudo apt-get install ros-kinetic-openni2-camera ros-kinetic-openni2-launch 
 sudo apt-get install ros-kinetic-astra-camera ros-kinetic-astra-launch
 sudo apt-get install ros-kinetic-depthimage-to-laserscan
+sudo apt-get install ros-kinetic-turtlebot-teleop
 ```
 
 # Install packages related **sensors**
@@ -49,11 +50,16 @@ roscore
 roslaunch turtlebot3_node turtlebot3_node.launch --screen
 roslaunch turtlebot3_slam turtlebot3_slam.launch
 rosrun rviz rviz -d `rospack find turtlebot3_slam`/rviz/turtlebot3_slam.rviz
-roslaunch teleop_twist_joy teleop.launch
+roslaunch turtlebot3_node keyboard_teleop.launch
 
 rosrun map_server map_saver
 ```
 
+## Teleop
+```
+roslaunch teleop_twist_joy teleop.launch
+rosrun turtlesim turtle_teleop_key turtle1/cmd_vel:=/cmd_vel
+```
 ## Turtlebot3 on PC (Navigation)
 ```
 roscore
