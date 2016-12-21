@@ -1,9 +1,9 @@
-# Overview
-# About
-# Preparation
-# Bringup
-# SLAM
-# Navigation
-# Applications
-# Simulation
-# Appendix
+# 1. Overview
+# 2. About
+# 3. Preparation
+# 4. Bringup
+# 5. SLAM
+# 6. Navigation
+# 7. Applications
+# 8. Simulation
+# 9. Appendix
