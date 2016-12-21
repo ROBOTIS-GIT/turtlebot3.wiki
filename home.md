@@ -16,4 +16,5 @@
 # 6. Navigation
 # 7. Applications
 # 8. Simulation
-# 9. Appendix
+# 9. frequently asked questions
+# 10. Appendix
