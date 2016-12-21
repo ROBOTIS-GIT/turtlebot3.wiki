@@ -6,6 +6,10 @@
 * [Introducing the Turtlebot3](introducing)
 
 # 2. About
+* [Version](version)
+* [Hardware](hardware)
+* [Software](software)
+
 # 3. Preparation
 # 4. Bringup
 # 5. SLAM
