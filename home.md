@@ -3,5 +3,5 @@
 </p>
 
 # TurtleBot3 Official Wiki
-* http://turtlebot3.rtfd.io
+* http://turtlebot3.robotis.com/
 
